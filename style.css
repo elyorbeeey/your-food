@@ -1,32 +1,39 @@
-body{
+body {
     max-width: 1920px;
 }
-.website{
- margin-left: 50px;
- font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
- font-size: 28px;
+
+.website {
+    margin-left: 50px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 28px;
 }
-.shadow{
+
+.shadow {
     opacity: 0.5;
 }
-.gif{
+
+.gif {
     width: 100%;
     height: 500px;
 }
-.gif-cont{
+
+.gif-cont {
     width: 100%;
     height: 100%;
 }
-.marq{
+
+.marq {
     display: flex;
     align-items: center;
     gap: 20px;
 }
-.gif-cont img{
+
+.gif-cont img {
     width: 416px;
     height: 288px;
 }
-.gif-cont h1{
+
+.gif-cont h1 {
     font-size: 322px;
     font-weight: 400;
 }
